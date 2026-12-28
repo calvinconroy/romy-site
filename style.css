@@ -49,9 +49,11 @@ a{color:var(--blue)}
 .tools figcaption{margin-top:26px;color:#c6d9ea}.tools strong{display:flex;gap:10px;align-items:center;color:#fff;font-weight:900;font-size:22px;line-height:1.2;margin-bottom:8px}.tools strong svg{color:#ffd35c}
 .duo{max-width:600px;margin-inline:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,28px)}.duo img{width:100%;height:auto;filter:drop-shadow(0 18px 24px #0005)}.duo img:last-child{margin-top:44px}
 .maps ul.tick{margin-bottom:24px}.maps .hint{color:#d3e7f5}.maps li strong{font-weight:800}
+.blush{background:#ffeef2}.blush.band .hint{color:var(--soft)}
 .wid img{max-width:350px;filter:none}.wid figcaption{color:var(--soft);margin-top:0}.wid strong{color:var(--navy)}
 .island{display:flex;align-items:center;gap:28px;margin:48px 0 30px}.island img{width:240px;height:auto;flex:none}.island p{margin:0;max-width:34em}
 .b .tag{color:var(--navy)}
+@media(min-width:861px){#photos .first{order:2}}
 .look-note{margin-top:28px}
 .meter{display:flex;height:8px;border-radius:9px;overflow:hidden;background:#ffffff40;margin:8px 0 10px}
 .meter i{display:block;transition:width .5s}
