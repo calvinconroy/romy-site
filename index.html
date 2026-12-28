@@ -23,7 +23,7 @@
 <main>
 <section class="hero">
 <picture><source media="(max-width:640px)" srcset="assets/scene-tall.webp"><img src="assets/scene-wide.webp" width="1672" height="795" alt="A backpack covered in flag patches on a wooden jetty, beside a longtail boat in a turquoise bay" fetchpriority="high"></picture>
-<div class="wrap top"><a href="index.html"><img src="assets/logo-white.png" width="440" height="133" alt="Romy home"></a><nav aria-label="Main"><a href="#money">Features</a><a href="support.html">Support</a></nav></div>
+<div class="wrap top"><a href="index.html"><img src="assets/logo-white.png" width="440" height="133" alt="Romy home"></a><nav aria-label="Main"><a href="#money">Features</a><a href="#ideas" class="wide">Voting</a><a href="support.html">Support</a></nav></div>
 <div class="wrap say">
 <h1>Your group trip,<br>planned and paid for</h1>
 <p>Romy keeps the plan, the bookings and the money in one place, so everyone knows what’s next and who still owes.</p>
@@ -89,10 +89,25 @@ If you could send this over by the date shown that would be great. Thanks 😊�
 <ul class="tick"><li>Attach booking confirmations to each event</li><li>See everything on a map, with one-tap directions</li><li>Get warned about overlaps and tight connections</li><li>Scan a booking to fill in the details, on devices with Apple Intelligence</li></ul></div>
 </div></section>
 
-<section class="band"><div class="wrap two">
+<section class="band" id="ideas"><div class="wrap two">
+<div><h2>Villa or lodge? Put it to a vote.</h2>
+<p class="lead">Not booked yet? Add the options to the Ideas tab with a price, link, photos and notes, then let the group choose.</p>
+<ul class="tick"><li>Everyone gives each option a thumbs up or down</li><li>See what the trip could cost, from the cheapest choices to the dearest</li><li>Booked it? Move the winner into your plan, price included</li></ul></div>
+<div class="demo vote">
+<div class="row"><span><strong style="font-size:21px;font-weight:900">Where shall we stay?</strong><br><span class="hint">17–22 June</span></span></div>
+<div class="opt" data-up="2" data-down="1"><div class="row"><span><strong>Beach villa</strong><small>Steps from the sand</small></span><b>£1,600</b></div>
+<div class="votes"><button type="button" aria-pressed="false" aria-label="Vote for Beach villa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10h4v11H2zm6 11V10l5-8c1.6 0 2.6 1.3 2.2 3L14.4 9H20a2 2 0 0 1 2 2.4l-1.6 8a2 2 0 0 1-2 1.6z"/></svg><span>2</span></button><button type="button" class="no" aria-pressed="false" aria-label="Vote against Beach villa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10h4v11H2zm6 11V10l5-8c1.6 0 2.6 1.3 2.2 3L14.4 9H20a2 2 0 0 1 2 2.4l-1.6 8a2 2 0 0 1-2 1.6z"/></svg><span>1</span></button><span class="faces" aria-hidden="true"><i style="--f:#6b5bd2;--v:#23a852">P</i><i style="--f:#1499a8;--v:#23a852">A</i><i style="--f:#e4526b;--v:#d6304c">S</i></span></div></div>
+<div class="opt" data-up="1" data-down="1"><div class="row"><span><strong>Hillside lodge</strong><small>Pool and a view</small></span><b>£1,360</b></div>
+<div class="votes"><button type="button" aria-pressed="false" aria-label="Vote for Hillside lodge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10h4v11H2zm6 11V10l5-8c1.6 0 2.6 1.3 2.2 3L14.4 9H20a2 2 0 0 1 2 2.4l-1.6 8a2 2 0 0 1-2 1.6z"/></svg><span>1</span></button><button type="button" class="no" aria-pressed="false" aria-label="Vote against Hillside lodge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10h4v11H2zm6 11V10l5-8c1.6 0 2.6 1.3 2.2 3L14.4 9H20a2 2 0 0 1 2 2.4l-1.6 8a2 2 0 0 1-2 1.6z"/></svg><span>1</span></button><span class="faces" aria-hidden="true"><i style="--f:#e4526b;--v:#23a852">S</i><i style="--f:#1499a8;--v:#d6304c">A</i></span></div></div>
+<div class="row est"><span>Estimated total</span><b>£1,360 – £1,600</b></div>
+<p class="hint" id="votemsg" aria-live="polite">Try it: tap a thumb to add your vote.</p>
+</div></div></section>
+
+<section class="band" style="background:var(--foam)"><div class="wrap two">
 <div><h2>Bring everyone in. Keep some things to yourself.</h2>
-<p class="lead">Invite people to the trip and choose who can edit and who can only look. Sharing uses iCloud and is in beta.</p></div>
-<div><ul class="tick" style="margin:0;font-size:19px;gap:20px"><li><strong>Costs are your choice.</strong> Share them with the group or keep them private.</li><li><strong>Passport details aren’t shared.</strong> People you invite see travellers’ names, not their passports.</li><li><strong>Not on iPhone?</strong> Send the plan or the costs as a PDF.</li></ul></div>
+<p class="lead">Invite people through iCloud and decide what each of them can do.</p>
+<dl class="roles"><div><dt>View only</dt><dd>See the plan</dd></div><div><dt>View &amp; vote</dt><dd>Vote and suggest ideas</dd></div><div><dt>Vote &amp; add events</dt><dd>Add to the plan too</dd></div><div><dt>Can edit</dt><dd>Change anything</dd></div></dl></div>
+<div><ul class="tick" style="margin:0;font-size:19px;gap:20px"><li><strong>Costs are your choice.</strong> Share them with the group or keep them private. Ideas have prices, so they’re only shared when costs are.</li><li><strong>Passport details aren’t shared.</strong> People you invite see travellers’ names, not their passports.</li><li><strong>Not on iPhone?</strong> Send the plan or the costs as a PDF.</li></ul></div>
 </div></section>
 
 <section class="band sand"><div class="wrap">
@@ -118,7 +133,8 @@ If you could send this over by the date shown that would be great. Thanks 😊�
 <div>
 <details open><summary>When can I get it?</summary><p>Romy is being prepared for the App Store. <a href="mailto:calvinconroy@gmail.com?subject=Tell%20me%20when%20Romy%20launches&body=Hi%20Calvin%2C%20please%20let%20me%20know%20when%20Romy%20is%20on%20the%20App%20Store.">Send me an email</a> and I’ll let you know when it’s out.</p></details>
 <details><summary>Does it work on Android?</summary><p>No, Romy is for iPhone and iPad. You can send anyone the plan or their costs as a PDF.</p></details>
-<details><summary>Does everyone in the group need the app?</summary><p>No. One person can run the whole trip in Romy and send PDFs and payment reminders by text or any messaging app. People only need Romy if you invite them to view or edit the trip.</p></details>
+<details><summary>Does everyone in the group need the app?</summary><p>No. One person can run the whole trip in Romy and send PDFs and payment reminders by text or any messaging app. People only need Romy if you invite them to view, vote on or edit the trip.</p></details>
+<details><summary>Can the group vote on where to stay?</summary><p>Yes. Add the options to the Ideas tab and invite people with voting access. They’ll need Romy, an Apple Account and a trip that shares its costs.</p></details>
 <details><summary>Can people pay each other through Romy?</summary><p>No. Romy records what’s been paid and what’s due. You send the money the way you normally would.</p></details>
 </div></div></section>
 
@@ -135,6 +151,11 @@ const draw=()=>{
   $('paidbar').style.width=paid/16+'%';$('paid').textContent='£'+paid.toLocaleString('en-GB')+' paid';$('left').textContent=paid<1600?'£'+(1600-paid).toLocaleString('en-GB')+' due':'All settled';
   $('msg').textContent=next<0?'Trip fully paid 🎉\n\nNobody left to chase.':`Hi ${payers[next][0]}! 👋\n\n✈️ Thailand 2027 – Payment Reminder\n🗓️ 1 May\n• £${payers[next][1]}.00 — Beach villa\n\nIf you could send this over by the date shown that would be great. Thanks 😊🙏`;
 };
+document.querySelectorAll('.opt').forEach(o=>{const v=[...o.querySelectorAll('button')],base=[+o.dataset.up,+o.dataset.down],faces=o.querySelector('.faces');
+v.forEach((b,i)=>b.addEventListener('click',()=>{const on=b.getAttribute('aria-pressed')!=='true';faces.querySelector('.me')?.remove();
+  v.forEach((x,j)=>{x.setAttribute('aria-pressed',on&&i===j);x.querySelector('span').textContent=base[j]+(on&&i===j)});
+  if(on)faces.insertAdjacentHTML('beforeend',`<i class="me" style="--f:#07294a;--v:${i?'#d6304c':'#23a852'}">You</i>`);
+  $('votemsg').textContent=on?`You voted ${i?'against':'for'} ${o.querySelector('strong').textContent}.`:'Vote removed.'}))});
 btns.forEach(b=>b.addEventListener('click',()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');draw()}));
 }
 </script>

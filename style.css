@@ -91,6 +91,23 @@ ul.tick li::before{content:"";position:absolute;left:0;top:2px;width:25px;height
 ul.tick li::after{content:"";position:absolute;left:9px;top:7px;width:6px;height:11px;border:solid #fff;border-width:0 3px 3px 0;rotate:42deg}
 .blue ul.tick li::before{background:#fff}.blue ul.tick li::after{border-color:var(--blue)}
 
+/* ideas and voting */
+.vote{border:2px solid var(--line);box-shadow:0 30px 60px -30px #07294a66}
+.opt{border:2px solid var(--line);border-radius:20px;padding:14px 16px;margin-top:14px}
+.opt strong{font-weight:900;font-size:18px}.opt small{display:block;color:var(--soft);font-size:14px;font-weight:600}
+.demo .opt .row b{font-size:21px;white-space:nowrap}
+.votes{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.votes button{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 16px;border:0;border-radius:99px;background:#eaf0f5;color:var(--ink);font:inherit;font-weight:800;cursor:pointer}
+.votes button[aria-pressed=false]:hover{background:#dbe6ee}
+.votes svg{width:19px;fill:currentColor}.votes .no svg{rotate:180deg}
+.votes [aria-pressed=true]{background:#d5f3de;color:#0e6530}.votes .no[aria-pressed=true]{background:#ffdce2;color:#a5172f}
+.faces{display:flex;gap:5px;margin-left:auto}
+.faces i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--f);color:#fff;font-style:normal;font-weight:900;font-size:13px;border:2px solid #fff;box-shadow:0 0 0 2px var(--v)}
+.faces .me{font-size:11px}
+.demo .est{margin:18px 0 8px;font-weight:800;flex-wrap:wrap}.demo .est b{font-size:clamp(19px,2vw,24px);white-space:nowrap}
+.roles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:28px 0 0}
+.roles div{background:#fff;border-radius:20px;padding:14px 18px}.roles dt{font-weight:900;font-size:18px;line-height:1.3}.roles dd{margin:2px 0 0;color:var(--soft);font-size:16px}
+
 /* extras */
 .sand{background:var(--sand)}
 .bits{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;margin-top:44px}
@@ -149,7 +166,7 @@ footer a{color:#fff;font-weight:700;padding-block:8px}
 @media(max-width:640px){
 .hero{height:max(700px,min(780px,190vw))}.hero h1{font-size:9vw}
 .hero picture img{object-position:50% 100%}
-.top{padding-block:14px}.top img{width:92px}.top nav a{padding:10px 9px;font-size:16px}
+.top{padding-block:14px}.top img{width:92px}.top nav a{padding:10px 9px;font-size:16px}.top nav .wide{display:none}
 .stand{margin-top:20px}
 .bits{grid-template-columns:minmax(0,1fr)}.bit,.bit.big{grid-column:auto;min-height:0}
 .zero{grid-template-columns:minmax(0,1fr)}
