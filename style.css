@@ -224,3 +224,8 @@ footer a{color:#fff;font-weight:700;padding-block:8px}
 .card{height:540px}.types{padding:20px 18px}.types ul{gap:12px 10px}.types strong{font-size:15.5px}
 .tools.wid{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding-inline:20px;scroll-padding-inline:20px}.wid figure{display:block;flex:0 0 min(290px,76vw);scroll-snap-align:start}.wid figcaption{margin-top:0}
 }
+
+.hero h1 span{display:block}.hero .say .strap{font-size:clamp(20px,2vw,27px);font-weight:900;margin:14px auto 0}.strap span{display:inline-block}.hero .say .strap+p{margin-top:8px;max-width:38em;text-wrap:balance}
+.hero picture::after{content:"";position:absolute;inset:0;background:linear-gradient(#0064c8b3,#0064c8a6 48%,#0064c800 66%)}
+@media(min-width:861px){.stand{margin-top:calc(590px - var(--h))}}
+@media(max-width:640px){.hero .say .soon{font-size:14px;padding:4px 12px}.hero picture::after{background:linear-gradient(#0064c8b3,#0064c8b3 62%,#0064c800 88%)}}
